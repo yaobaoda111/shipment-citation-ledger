@@ -1,0 +1,2 @@
+"""Shipment citation collection service."""
+
